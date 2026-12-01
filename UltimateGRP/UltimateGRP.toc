@@ -1,0 +1,13 @@
+## Interface: 50400
+## Title: |cff66ccffUltimateGRP|r
+## Notes: Groups every addon minimap icon into a single button. Settings: /ugrp
+## Notes-esES: Agrupa en un solo botón los iconos de todos los addons del minimapa. Configuración: /ugrp
+## Notes-esMX: Agrupa en un solo botón los iconos de todos los addons del minimapa. Configuración: /ugrp
+## Author: warrinton
+## X-Discord: @warrinton
+## Version: 1.0.0.2
+## SavedVariables: UltimateGRPDB
+
+Locale.lua
+Core.lua
+Options.lua

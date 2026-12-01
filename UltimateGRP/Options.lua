@@ -705,5 +705,10 @@ function G:BuildLauncher()
 		if GameMenuFrame then HideUIPanel(GameMenuFrame) end
 		G:ToggleWindow(true)
 	end)
+	-- v1.0.0.3: créditos
+	local credits = launcher:CreateFontString(nil, "ARTWORK", "GameFontDisableSmall")
+	credits:SetPoint("TOPLEFT", open, "BOTTOMLEFT", 0, -16)
+	credits:SetWidth(560); credits:SetJustifyH("LEFT")
+	credits:SetText(L["CREDITS"])
 	InterfaceOptions_AddCategory(launcher)
 end

@@ -1,0 +1,22 @@
+UltimateGRP - Créditos
+======================
+
+Autor
+  warrinton  (Discord: @warrinton)
+
+Código
+  Código propio, sin librerías ni imágenes de terceros incluidas.
+
+Compatibilidad
+  LibDBIcon-1.0: muchos addons la usan para su icono del minimapa. Si está cargada,
+  UltimateGRP se integra con ella (recibe el aviso cuando un addon crea su icono y le
+  devuelve el control al soltarlo). No incluye código de LibDBIcon ni depende de ella.
+
+Interfaz
+  Mismo estilo que los demás addons del autor (RuEn Translator, UltimatePointer,
+  UltimateLeader, UltimateArenas).
+
+World of Warcraft
+  World of Warcraft y Blizzard Entertainment son marcas registradas de Blizzard
+  Entertainment, Inc. Este addon no está creado, respaldado ni patrocinado por Blizzard.
+  Usa solo la API pública de addons del juego.

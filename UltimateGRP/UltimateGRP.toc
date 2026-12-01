@@ -5,7 +5,8 @@
 ## Notes-esMX: Agrupa en un solo botón los iconos de todos los addons del minimapa. Configuración: /ugrp
 ## Author: warrinton
 ## X-Discord: @warrinton
-## Version: 1.0.0.2
+## Version: 1.0.0.3
+## X-Credits: Own code, no bundled libraries. Integrates with LibDBIcon-1.0 when other addons use it. Not an official Blizzard product.
 ## SavedVariables: UltimateGRPDB
 
 Locale.lua

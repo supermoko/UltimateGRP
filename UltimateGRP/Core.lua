@@ -1,5 +1,5 @@
 -------------------------------------------------------------------------------------
--- UltimateGRP v1.0.0.2  (Autor: warrinton · Discord: @warrinton)
+-- UltimateGRP v1.0.0.3  (Autor: warrinton · Discord: @warrinton)
 -- Para World of Warcraft 5.4.8 (Mists of Pandaria).
 --
 -- Agrupa en un solo botón del minimapa los iconos de todos los addons. Al hacer clic
@@ -10,12 +10,16 @@
 --     LibDBIcon) y los pasa al contenedor. Al soltarlos vuelven a su sitio.
 --   * Contenedor: rejilla configurable (columnas, tamaño, separación, fondo...).
 --   * Botón del minimapa y ventana de configuración como en nuestros otros addons.
+--
+-- Créditos (ver CREDITS.txt): código propio, sin librerías incluidas. Si otro addon usa
+-- LibDBIcon-1.0, UltimateGRP lo detecta y se integra con él (no incluye su código).
+-- World of Warcraft es una marca de Blizzard Entertainment. Addon no oficial.
 -------------------------------------------------------------------------------------
 UltimateGRP = UltimateGRP or {}
 local G = UltimateGRP
 local L = G.L
 
-G.VERSION = "1.0.0.2"
+G.VERSION = "1.0.0.3"
 
 G.OPEN_MODES   = { "click", "hover" }
 G.POSITIONS    = { "button", "free" }

@@ -10,11 +10,11 @@ Agrupa en un solo botón del minimapa los iconos de todos los addons para **Worl
 *Ventana de configuración con la vista previa del contenedor y, arriba a la derecha, el contenedor abierto con 7 iconos agrupados.*
 
 ## Descargas
-- **UltimateGRP 1.0.0.3:** [descargar zip](https://github.com/supermoko/UltimateGRP/archive/refs/heads/main.zip) · [cómo instalarlo](#instalación)
+- **UltimateGRP 1.0.0.3:** [UltimateGRP-1.0.0.3.zip](descargas/UltimateGRP-1.0.0.3.zip?raw=1) · [cómo instalarlo](#instalación)
 
 ## Instalación
-1. Descarga el addon: **[UltimateGRP (zip)](https://github.com/supermoko/UltimateGRP/archive/refs/heads/main.zip)**.
-2. Descomprime el zip. Dentro de la carpeta `UltimateGRP-main` está la carpeta `UltimateGRP`: cópiala en `World of Warcraft/Interface/AddOns/`.
+1. Descarga el addon: **[UltimateGRP-1.0.0.3.zip](descargas/UltimateGRP-1.0.0.3.zip?raw=1)**.
+2. Descomprime el zip y copia la carpeta `UltimateGRP` en `World of Warcraft/Interface/AddOns/`.
 3. Entra al juego y escribe `/ugrp` para abrir la configuración.
 
 ## Funciones
